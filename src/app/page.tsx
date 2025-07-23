@@ -482,7 +482,7 @@ export default function Portfolio() {
                 <div 
                   className="w-1/2 mx-auto h-60 md:h-72 lg:h-80 overflow-hidden transition-all duration-300 rounded-lg"
                   style={{
-                    backgroundColor: isDark ? '#00E5FF' : '#22C55E'
+                    backgroundColor: isDark ? '#34D399' : '#22C55E'
                   }}
                 >
                   {/* Placeholder content - could be replaced with actual images */}
@@ -578,7 +578,7 @@ export default function Portfolio() {
                   color: isDark ? 'rgba(245, 245, 240, 0.6)' : 'rgba(45, 24, 16, 0.6)'
                 }}
               >
-                Startup Project • 2023-2024
+                Startup Project • 2024-2025
               </p>
               <p 
                 className="text-base leading-relaxed"
@@ -875,7 +875,7 @@ export default function Portfolio() {
                       href="mailto:shethshubh@gmail.com"
                       className="text-base hover:underline transition-colors duration-300"
                       style={{
-                        color: isDark ? '#00E5FF' : '#22C55E'
+                        color: isDark ? '#CCFF00' : '#22C55E'
                       }}
                     >
                       shethshubh@gmail.com
@@ -889,7 +889,7 @@ export default function Portfolio() {
           rel="noopener noreferrer"
                       className="text-base hover:underline transition-colors duration-300"
                       style={{
-                        color: isDark ? '#00E5FF' : '#22C55E'
+                        color: isDark ? '#CCFF00' : '#22C55E'
                       }}
                     >
                       www.shubhsheth.info
@@ -943,7 +943,7 @@ export default function Portfolio() {
                   type="submit"
                   className="w-full py-3 rounded-md font-semibold text-base transition-all duration-300 hover-lift"
                   style={{
-                    backgroundColor: isDark ? '#00E5FF' : '#22C55E',
+                    backgroundColor: isDark ? '#CCFF00' : '#22C55E',
                     color: isDark ? '#1A0F08' : '#FFFFFF'
                   }}
                   whileHover={{ scale: 1.02 }}
