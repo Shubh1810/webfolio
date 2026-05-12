@@ -3,9 +3,9 @@
 import { useEffect, useRef } from 'react'
 import Lenis from 'lenis'
 
-const TEXT_PRIMARY   = 'rgba(216, 210, 196, 0.90)'
-const TEXT_SECONDARY = 'rgba(216, 210, 196, 0.45)'
-const TEXT_DIM       = 'rgba(216, 210, 196, 0.28)'
+const TEXT_PRIMARY   = 'rgba(216, 210, 196, 0.95)'
+const TEXT_SECONDARY = 'rgba(216, 210, 196, 0.68)'
+const TEXT_DIM       = 'rgba(216, 210, 196, 0.48)'
 
 const projects = [
   {
@@ -69,7 +69,7 @@ export default function Portfolio() {
           }}
         >
           {/* Name */}
-          <div>
+          <div style={{ marginLeft: '-28px' }}>
             <h1
               className="josefin"
               style={{
@@ -84,15 +84,35 @@ export default function Portfolio() {
             </h1>
             <p
               style={{
-                fontSize: '14px',
-                color: TEXT_SECONDARY,
+                fontSize: '17px',
+                color: 'rgba(216, 210, 196, 0.84)',
                 marginTop: '24px',
                 letterSpacing: '0.04em',
-                fontWeight: 300,
+                fontWeight: 400,
               }}
             >
               AI Engineer / Builder
             </p>
+
+            <div style={{ marginTop: '250px' }}>
+              <p style={{ fontSize: '13px', color: TEXT_DIM, lineHeight: 1.35, margin: 0 }}>
+                For business inquiries, email me at
+              </p>
+              <a
+                href="mailto:shethshubh@gmail.com"
+                style={{
+                  fontSize: '13px',
+                  color: TEXT_SECONDARY,
+                  textDecoration: 'none',
+                  transition: 'color 0.25s ease',
+                  display: 'inline-block',
+                }}
+                onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = TEXT_PRIMARY)}
+                onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = TEXT_SECONDARY)}
+              >
+                shethshubh@gmail.com
+              </a>
+            </div>
           </div>
 
           {/* About Me — right column */}
@@ -102,7 +122,7 @@ export default function Portfolio() {
                 fontSize: '15px',
                 letterSpacing: '0.18em',
                 color: TEXT_SECONDARY,
-                marginBottom: '4px',
+                marginBottom: '0',
                 fontWeight: 400,
               }}
             >
@@ -136,26 +156,7 @@ export default function Portfolio() {
           </div>
         </div>
 
-        {/* Lower: contact info */}
-        <div style={{ paddingBottom: '48px' }}>
-          <p style={{ fontSize: '13px', color: TEXT_DIM, lineHeight: 1.7 }}>
-            For business inquiries, email me at
-          </p>
-          <a
-            href="mailto:shethshubh@gmail.com"
-            style={{
-              fontSize: '13px',
-              color: TEXT_SECONDARY,
-              textDecoration: 'none',
-              transition: 'color 0.25s ease',
-              display: 'inline-block',
-            }}
-            onMouseEnter={e => ((e.currentTarget as HTMLElement).style.color = TEXT_PRIMARY)}
-            onMouseLeave={e => ((e.currentTarget as HTMLElement).style.color = TEXT_SECONDARY)}
-          >
-            shethshubh@gmail.com
-          </a>
-        </div>
+        <div />
       </section>
 
       {/* ══ WORKS ════════════════════════════════════════════════ */}

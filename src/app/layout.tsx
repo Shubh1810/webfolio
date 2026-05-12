@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import { Inter } from 'next/font/google'
 import { Oswald } from 'next/font/google'
 import Sidebar from '@/components/header'
-import Cursor from '@/components/Cursor'
+import BackgroundMorph from '@/components/BackgroundMorph'
 import './globals.css'
 
 const inter = Inter({
@@ -51,7 +51,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         className="antialiased"
         style={{ fontFamily: 'var(--font-inter), system-ui, sans-serif' }}
       >
-        <Cursor />
+        <BackgroundMorph />
         <Sidebar />
         <div className="main-content">
           {children}
